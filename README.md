@@ -20,12 +20,13 @@
 
 **v2.2 提示词依赖**
 
-五种模式生成或审查交接提示词时使用 `liuliu-prompt-forge`。本仓库未捆绑该技能。请将它单独安装到 Codex 技能目录，并保留目录名 `liuliu-prompt-forge`。缺少依赖时只交付可核实的资料稿，注明未生成提示词，不会自动调用其他同类技能。
+五种模式生成或审查交接提示词时使用 [liuliu-prompt-forge](https://github.com/gubanqi/liuliu-prompt-forge#安装)。本仓库未捆绑该技能。请将它单独安装到 Codex 技能目录，并保留目录名 `liuliu-prompt-forge`。缺少依赖时只交付可核实的资料稿，注明未生成提示词，不会自动调用其他同类技能。
 
-在 PowerShell 中执行以下命令。如果已安装，请先核对现有版本。
+在 PowerShell 中执行以下命令。如果已安装其中一个技能，请跳过对应的 git clone 命令。
 
 ```powershell
 $base = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+git clone https://github.com/gubanqi/liuliu-prompt-forge.git (Join-Path $base 'skills/liuliu-prompt-forge')
 git clone https://github.com/gubanqi/liuliu-context-checkpoint.git (Join-Path $base 'skills/liuliu-context-checkpoint')
 ```
 
