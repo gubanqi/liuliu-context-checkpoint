@@ -1,0 +1,4 @@
+interface:
+  display_name: "溜溜 · 上下文管理"
+  short_description: "为长期项目保存阶段进度、恢复对话、检查记录并交付 Markdown 迁移文档"
+  default_prompt: "请用 $liuliu-context-checkpoint 检查当前项目的交接记录。"
