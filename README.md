@@ -16,7 +16,11 @@
 
 ## 安装
 
-需要 Git、Python 3.9 或更高版本，以及支持 Skill 的 Codex 环境。Python 脚本只用标准库。生成续接提示词还需单独安装名为 `prompt-engineering` 的 Skill，本仓库未包含该依赖。缺少它时仅生成资料稿。
+需要 Git、Python 3.9 或更高版本，以及支持 Skill 的 Codex 环境。Python 脚本只用标准库。
+
+**v2.2 提示词依赖**
+
+五种模式生成或审查交接提示词时使用 `liuliu-prompt-forge`。本仓库未捆绑该技能。请将它单独安装到 Codex 技能目录，并保留目录名 `liuliu-prompt-forge`。缺少依赖时只交付可核实的资料稿，注明未生成提示词，不会自动调用其他同类技能。
 
 在 PowerShell 中执行以下命令。如果已安装，请先核对现有版本。
 
